@@ -1,0 +1,38 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Data and logs
+data/
+logs/
+tmp/
+temp/
+*.log
+*.tmp
+*.temp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+build/
+coverage/
+.next/
+.nuxt/
+
+# Go
+target/
+
+# Misc
+score.json
+.DS_Store
+*.swp
+*.swo
